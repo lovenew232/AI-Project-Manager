@@ -40,11 +40,7 @@ export default function SprintCard({ data, jiraUrl }) {
           centerLabel={`${Math.round(data.completion_percentage || 0)}%`}
           centerSub="done"
         />
-        <div className="card-visual__meta">
-          <div className="stat-line"><span>Sprint</span><span>{data.sprint_name || '—'}</span></div>
-          <div className="stat-line"><span>Velocity</span><span>{data.velocity ?? '—'}</span></div>
-          
-        </div>
+       
       </div>
 
       <div className="kpi-row">
